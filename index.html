@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Darz-Web-Clone</title>
+    <link rel="stylesheet" href="style.css">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+ 
+
+</head>
+<body>
+   <div id="container">
+<div id="image">
+<img src="3b870cb043c7f8a9741cbf66329e294e.png" alt="">
+<nav class="navbar bg-1 fg-2">
+  <div class="container-fluid srch-br">
+    <form class="d-flex w-100 "  role="search">
+      <input class="form-control me-2 " type="search"  placeholder="Search in Daraz" aria-label="Search"/>
+      <button class="btn-outline theme-success border-0 srch-btn" type="submit">Search</button>
+    </form>
+  </div>
+</nav>
+<nav class="navbar md:navbar-expand bg-1 fg-2 thr-ln" style="background-color: #f85606;">
+  <div class="container-fluid">
+    <a class="navbar-brand text-white" href="#"></a>
+    
+    <button class="btn-icon navbar-toggler lnes ms-auto border-0" type="button" data-bs-toggle="drawer" data-bs-target="#navbarTopDrawer" aria-controls="navbarTopDrawer">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Ye dialog NAV ke bahar hona chahiye -->
+<dialog class="drawer drawer-top" tabindex="-1" id="navbarTopDrawer" aria-labelledby="navbarTopDrawerLabel">
+  <div class="drawer-header">
+    <h5 class="drawer-title" id="navbarTopDrawerLabel">Menu</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+  </div>
+  <div class="drawer-body">
+    <ul class="navbar-nav">
+      <li class="nav-item"><a class="nav-link" href="#">Save More on App</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Sell On Daraz</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Help & Support</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Login</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Sign Up</a></li>
+    </ul>
+  </div>
+</dialog>
+</div>
+
+    
+  
+  
+<!-- Daraz style slider 85% width -->
+<div id="darazSlider" class="carousel slide mx-auto" data-bs-ride="carousel" style="width: 90%; margin-top: 20px;">
+
+  <!-- Dots neeche wale -->
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#darazSlider" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#darazSlider" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#darazSlider" data-bs-slide-to="2"></button>
+  </div>
+
+  <!-- Images -->
+  <div class="carousel-inner rounded-3">
+    <div class="carousel-item active">
+      <img src="947cfc0e-a6ec-4c42-b0e9-5ca7b9be607c_PK-1976-688.jpg_2200x2200q80.jpg_.avif" class="d-block w-100 daraz-slide-img" alt="slide 1">
+    </div>
+    <div class="carousel-item">
+      <img src="114aae63-df2d-461d-9e16-3e3948f68852_PK-1976-688.jpg_2200x2200q80.jpg_.avif" class="d-block w-100 daraz-slide-img" alt="slide 2">
+    </div>
+    <div class="carousel-item">
+      <img src="9f505dce-8647-4568-8ff6-95d8378cad63_PK-1976-688.jpg_2200x2200q80.jpg_.avif" class="d-block w-100 daraz-slide-img" alt="slide 3">
+    </div>
+  </div>
+
+  <!-- Left Right buttons -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#darazSlider" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#darazSlider" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+<div class="container my-4">
+  <h5 class="mb-3">Just For You</h5>
+  <div class="row g-2">
+    <!-- Card 1 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="S3015b7cf750f4338b453a13872e0f6b21.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">REVIBE -  Peace Printed Tracksuit For Men - Hoodies For Men</p>
+          <p class="text-primary fw-bold">Rs. 1499</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="S31c468485e364ec1b339de4d7d0d4c996.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">TRENDY FASHION WINTER ELLEGANT ZIPPER TRACKSUIT PRINTED T SHIRT AND TROUSER NEW ARRIVALS 
+          <p class="text-primary fw-bold">Rs. 1799</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 3 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="S68f2e876448f48cabff634fc41a07a2f8.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">Richman Men's Tracksuit Set Full Zip Long Sleeve Jogging Running Sweatsuits
+</p>
+          <p class="text-primary fw-bold">Rs. 2299</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 4 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="Sb7a0e41f23b24379ac19fa12c76bb2b92.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">AR Arm Zipper Style Winter Track-suit.
+</p>
+          <p class="text-primary fw-bold">Rs. 1,999</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 5 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="bf9a37e5b7ac3983253e608b05504616.jpg_400x400q75.avif" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">Mens Fleece Winter Tracksuit For Mens 2pcs</p>
+          <p class="text-primary fw-bold">Rs.2,499</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 6 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="af51190f2c954b6bf6f97b473b330410.jpg_400x400q75.avif" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">Hand with coffee printed highly recommended winter tracksuit for men and boys</p>
+          <p class="text-primary fw-bold">Rs.1,499 </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container my-4">
+  <h5 class="mb-3">Just For You</h5>
+  <div class="row g-2">
+    <!-- Card 1 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="S3015b7cf750f4338b453a13872e0f6b21.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">REVIBE -  Peace Printed Tracksuit For Men - Hoodies For Men</p>
+          <p class="text-primary fw-bold">Rs. 1499</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="S31c468485e364ec1b339de4d7d0d4c996.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">TRENDY FASHION WINTER ELLEGANT ZIPPER TRACKSUIT PRINTED T SHIRT AND TROUSER NEW ARRIVALS 
+          <p class="text-primary fw-bold">Rs. 1799</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 3 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="S68f2e876448f48cabff634fc41a07a2f8.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">Richman Men's Tracksuit Set Full Zip Long Sleeve Jogging Running Sweatsuits
+</p>
+          <p class="text-primary fw-bold">Rs. 2299</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 4 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="Sb7a0e41f23b24379ac19fa12c76bb2b92.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">AR Arm Zipper Style Winter Track-suit.
+</p>
+          <p class="text-primary fw-bold">Rs. 1,999</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 5 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="bf9a37e5b7ac3983253e608b05504616.jpg_400x400q75.avif" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">Mens Fleece Winter Tracksuit For Mens 2pcs</p>
+          <p class="text-primary fw-bold">Rs.2,499</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 6 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="af51190f2c954b6bf6f97b473b330410.jpg_400x400q75.avif" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">Hand with coffee printed highly recommended winter tracksuit for men and boys</p>
+          <p class="text-primary fw-bold">Rs.1,499 </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container my-4">
+  <h5 class="mb-3">Just For You</h5>
+  <div class="row g-2">
+    <!-- Card 1 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="S3015b7cf750f4338b453a13872e0f6b21.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">REVIBE -  Peace Printed Tracksuit For Men - Hoodies For Men</p>
+          <p class="text-primary fw-bold">Rs. 1499</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="S31c468485e364ec1b339de4d7d0d4c996.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">TRENDY FASHION WINTER ELLEGANT ZIPPER TRACKSUIT PRINTED T SHIRT AND TROUSER NEW ARRIVALS 
+          <p class="text-primary fw-bold">Rs. 1799</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 3 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="S68f2e876448f48cabff634fc41a07a2f8.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">Richman Men's Tracksuit Set Full Zip Long Sleeve Jogging Running Sweatsuits
+</p>
+          <p class="text-primary fw-bold">Rs. 2299</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 4 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="Sb7a0e41f23b24379ac19fa12c76bb2b92.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">AR Arm Zipper Style Winter Track-suit.
+</p>
+          <p class="text-primary fw-bold">Rs. 1,999</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 5 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="bf9a37e5b7ac3983253e608b05504616.jpg_400x400q75.avif" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">Mens Fleece Winter Tracksuit For Mens 2pcs</p>
+          <p class="text-primary fw-bold">Rs.2,499</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 6 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="af51190f2c954b6bf6f97b473b330410.jpg_400x400q75.avif" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">Hand with coffee printed highly recommended winter tracksuit for men and boys</p>
+          <p class="text-primary fw-bold">Rs.1,499 </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container my-4">
+  <h5 class="mb-3">Just For You</h5>
+  <div class="row g-2">
+    <!-- Card 1 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="S3015b7cf750f4338b453a13872e0f6b21.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">REVIBE -  Peace Printed Tracksuit For Men - Hoodies For Men</p>
+          <p class="text-primary fw-bold">Rs. 1499</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="S31c468485e364ec1b339de4d7d0d4c996.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">TRENDY FASHION WINTER ELLEGANT ZIPPER TRACKSUIT PRINTED T SHIRT AND TROUSER NEW ARRIVALS 
+          <p class="text-primary fw-bold">Rs. 1799</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 3 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="S68f2e876448f48cabff634fc41a07a2f8.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">Richman Men's Tracksuit Set Full Zip Long Sleeve Jogging Running Sweatsuits
+</p>
+          <p class="text-primary fw-bold">Rs. 2299</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 4 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="Sb7a0e41f23b24379ac19fa12c76bb2b92.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">AR Arm Zipper Style Winter Track-suit.
+</p>
+          <p class="text-primary fw-bold">Rs. 1,999</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 5 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="bf9a37e5b7ac3983253e608b05504616.jpg_400x400q75.avif" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">Mens Fleece Winter Tracksuit For Mens 2pcs</p>
+          <p class="text-primary fw-bold">Rs.2,499</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 6 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="af51190f2c954b6bf6f97b473b330410.jpg_400x400q75.avif" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">Hand with coffee printed highly recommended winter tracksuit for men and boys</p>
+          <p class="text-primary fw-bold">Rs.1,499 </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container my-4">
+  <h5 class="mb-3">Just For You</h5>
+  <div class="row g-2">
+    <!-- Card 1 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="S3015b7cf750f4338b453a13872e0f6b21.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">REVIBE -  Peace Printed Tracksuit For Men - Hoodies For Men</p>
+          <p class="text-primary fw-bold">Rs. 1499</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="S31c468485e364ec1b339de4d7d0d4c996.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">TRENDY FASHION WINTER ELLEGANT ZIPPER TRACKSUIT PRINTED T SHIRT AND TROUSER NEW ARRIVALS 
+          <p class="text-primary fw-bold">Rs. 1799</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 3 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="S68f2e876448f48cabff634fc41a07a2f8.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">Richman Men's Tracksuit Set Full Zip Long Sleeve Jogging Running Sweatsuits
+</p>
+          <p class="text-primary fw-bold">Rs. 2299</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 4 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="Sb7a0e41f23b24379ac19fa12c76bb2b92.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">AR Arm Zipper Style Winter Track-suit.
+</p>
+          <p class="text-primary fw-bold">Rs. 1,999</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 5 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="bf9a37e5b7ac3983253e608b05504616.jpg_400x400q75.avif" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">Mens Fleece Winter Tracksuit For Mens 2pcs</p>
+          <p class="text-primary fw-bold">Rs.2,499</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 6 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="af51190f2c954b6bf6f97b473b330410.jpg_400x400q75.avif" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">Hand with coffee printed highly recommended winter tracksuit for men and boys</p>
+          <p class="text-primary fw-bold">Rs.1,499 </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container my-4">
+  <h5 class="mb-3">Just For You</h5>
+  <div class="row g-2">
+    <!-- Card 1 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="S3015b7cf750f4338b453a13872e0f6b21.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">REVIBE -  Peace Printed Tracksuit For Men - Hoodies For Men</p>
+          <p class="text-primary fw-bold">Rs. 1499</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="S31c468485e364ec1b339de4d7d0d4c996.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">TRENDY FASHION WINTER ELLEGANT ZIPPER TRACKSUIT PRINTED T SHIRT AND TROUSER NEW ARRIVALS 
+          <p class="text-primary fw-bold">Rs. 1799</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 3 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="S68f2e876448f48cabff634fc41a07a2f8.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">Richman Men's Tracksuit Set Full Zip Long Sleeve Jogging Running Sweatsuits
+</p>
+          <p class="text-primary fw-bold">Rs. 2299</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 4 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="Sb7a0e41f23b24379ac19fa12c76bb2b92.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">AR Arm Zipper Style Winter Track-suit.
+</p>
+          <p class="text-primary fw-bold">Rs. 1,999</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 5 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="bf9a37e5b7ac3983253e608b05504616.jpg_400x400q75.avif" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">Mens Fleece Winter Tracksuit For Mens 2pcs</p>
+          <p class="text-primary fw-bold">Rs.2,499</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 6 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="af51190f2c954b6bf6f97b473b330410.jpg_400x400q75.avif" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">Hand with coffee printed highly recommended winter tracksuit for men and boys</p>
+          <p class="text-primary fw-bold">Rs.1,499 </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container my-4">
+  <h5 class="mb-3">Just For You</h5>
+  <div class="row g-2">
+    <!-- Card 1 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="S3015b7cf750f4338b453a13872e0f6b21.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">REVIBE -  Peace Printed Tracksuit For Men - Hoodies For Men</p>
+          <p class="text-primary fw-bold">Rs. 1499</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="S31c468485e364ec1b339de4d7d0d4c996.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">TRENDY FASHION WINTER ELLEGANT ZIPPER TRACKSUIT PRINTED T SHIRT AND TROUSER NEW ARRIVALS 
+          <p class="text-primary fw-bold">Rs. 1799</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 3 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="S68f2e876448f48cabff634fc41a07a2f8.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">Richman Men's Tracksuit Set Full Zip Long Sleeve Jogging Running Sweatsuits
+</p>
+          <p class="text-primary fw-bold">Rs. 2299</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 4 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="Sb7a0e41f23b24379ac19fa12c76bb2b92.jpg_400x400q80.jpg_.webp" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">AR Arm Zipper Style Winter Track-suit.
+</p>
+          <p class="text-primary fw-bold">Rs. 1,999</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 5 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="bf9a37e5b7ac3983253e608b05504616.jpg_400x400q75.avif" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">Mens Fleece Winter Tracksuit For Mens 2pcs</p>
+          <p class="text-primary fw-bold">Rs.2,499</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 6 -->
+    <div class="col-6 col-md-2">
+      <div class="card border-0">
+        <img src="af51190f2c954b6bf6f97b473b330410.jpg_400x400q75.avif" class="card-img-top" alt="...">
+        <div class="card-body p-1">
+          <p class="card-text small mb-1">Hand with coffee printed highly recommended winter tracksuit for men and boys</p>
+          <p class="text-primary fw-bold">Rs.1,499 </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Daraz Floating Left Nav - Bootstrap style -->
+<div class="daraz-float-nav">
+  <button class="float-btn" id="scrollTopBtn">
+    <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 8l-6 6 1.41 1.41L12 10.83l4.59 4.58L18 14z"/></svg>
+  </button>
+
+  <a href="#flash-sale" class="float-btn" data-text="Flash Sale">
+    <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg>
+    <span>Flash Sale</span>
+  </a>
+
+  <a href="#categories" class="float-btn" data-text="Categories">
+    <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 4h6v6H4V4zm10 0h6v6h-6V4zM4 14h6v6H4v-6zm10 0h6v6h-6v-6z"/></svg>
+    <span>Categories</span>
+  </a>
+
+  <a href="#just-for-you" class="float-btn" data-text="Just For You">
+    <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 12c2.21 0 4-1.79 4-4S14.21 4 12 4 8 5.79 8 8s1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+    <span>Just For You</span>
+  </a>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   </div>
+   <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+   
+</body>
+
+</html> 
