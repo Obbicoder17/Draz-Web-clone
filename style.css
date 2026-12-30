@@ -149,3 +149,11 @@ width: 700px !important;
   border-bottom: 1px solid #eee;
   justify-content: center;
 }
+#see-more{
+  color: blue;
+  font-weight: 500;
+  cursor: grab;
+}
+#see-more:hover{
+  text-decoration: underline;
+}
